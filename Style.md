@@ -12,3 +12,6 @@ ESS and R and Open Source and built with tools everybody has access too so we sh
 
 We have first repo named `presentation-*` and it may be easiest if the others followed the naming pattern.  Similarly, we may want to settle on some common style files etc as we progress along with more content.
 
+#### Technology for producing presentations
+
+Based on the discussion [here](https://github.com/ess-intro/ess-intro/issues/3) it sounds like Rmarkdown and orgmode are popular choices for actually writing the presentations. There is flexibility if you *really really* want an excuse to use technology-X. However, to make it easier for others to benefit from your work, it is probably best to use something the majority is familiar with and Rmarkdown and orgmode tick that box. Moreover, they are both easy to export to HTML and PDFs which might be useful in the future.
