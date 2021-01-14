@@ -5,3 +5,4 @@ We are aiming to produce a set if introductory documents showing the magic of [E
 ### On-going discussions are grouped here
 - [Topics](Topics) we may want to cover as well as who may cover them
 - [Style](Style) to see how we can achieve a somewhat coherent look and feel
+- [Resources and references](Resources) which are relevant to the the emacs/R/ESS life
