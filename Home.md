@@ -9,3 +9,4 @@ We are aiming to produce a set of introductory documents showing the magic of [E
 ### General Support for using Emacs, ESS, and R
 
 - [Resources](Resources) which are relevant to the the emacs/R/ESS life
+- [Glossary](Glossary) of some terms one may encounter here
