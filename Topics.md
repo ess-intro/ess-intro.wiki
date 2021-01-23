@@ -1,5 +1,24 @@
 ## Topics
 
+### In Preparation
+
+The following list tries to order the presentations from 'general' ("intro") to more 'specific' (and the order is by no means final).
+
+- [ESS Installation](https://github.com/ess-intro/presentation-ess-base-install) by @plantarum.  Possible reviewers: TBD 
+- [ESS with Spacemacs](https://github.com/ess-intro/presentation-ess-from-spacemacs) by @aezarebski. Possible reviewers: TBD 
+- [ESS and RMarkdown](https://github.com/ess-intro/presentation-rmarkdown) by @plantarum.  Possible reviewers: TBD 
+- [ESS and Org-Mode](https://github.com/ess-intro/presentation-org-mode) by @greg-minshall.  Possible reviewers: TBD  
+- [Customizing and Extending](https://github.com/ess-intro/presentation-ess-customization/) by @frederic-santos. Possible reviewers: TBD 
+- [ESS with Remote Servers](https://github.com/ess-intro/presentation-remote-server) by @chr1swallace. Possible reviewers: TBD 
+
+### Needed
+
+This is a subset of possible topics from below. Please 'adopt' a topic and add it.  It can be moved up as progress is made.
+
+- [Basic Emacs Editing]() maybe @eddelbuettel (who thinks we need this but is a little worried about doing it being 'too large')
+
+### Old Content Below
+
 (The initial list is from our [initial collabedit page](http://collabedit.com/537yq) and copied over 2021-01-02 15:14 CST.)
 
 1. installing ESS (possibly special mention to the bundles by VG for Windows
