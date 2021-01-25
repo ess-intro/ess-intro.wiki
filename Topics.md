@@ -8,7 +8,7 @@ The following list tries to order the presentations from 'general' ("intro") to 
 - [ESS with Spacemacs](https://github.com/ess-intro/presentation-ess-from-spacemacs) by @aezarebski. Possible reviewers: TBD 
 - [ESS and RMarkdown](https://github.com/ess-intro/presentation-rmarkdown) by @plantarum.  Possible reviewers: TBD 
 - [ESS and Org-Mode](https://github.com/ess-intro/presentation-org-mode) by @greg-minshall.  Possible reviewers: @frederic-santos  
-- [Customizing and Extending](https://github.com/ess-intro/presentation-ess-customization/) by @frederic-santos. Possible reviewers: TBD 
+- [Customizing and Extending](https://github.com/ess-intro/presentation-ess-customization/) by @frederic-santos. Possible reviewers: @plantarum 
 - [ESS with Remote Servers](https://github.com/ess-intro/presentation-remote-server) by @chr1swallace. Possible reviewers: TBD 
 
 ### Needed
