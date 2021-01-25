@@ -4,18 +4,19 @@
 
 The following list tries to order the presentations from 'general' ("intro") to more 'specific' (and the order is by no means final).
 
-- [ESS Installation](https://github.com/ess-intro/presentation-ess-base-install) by @plantarum.  Possible reviewers: TBD 
-- [ESS with Spacemacs](https://github.com/ess-intro/presentation-ess-from-spacemacs) by @aezarebski. Possible reviewers: TBD 
-- [ESS and RMarkdown](https://github.com/ess-intro/presentation-rmarkdown) by @plantarum.  Possible reviewers: TBD 
-- [ESS and Org-Mode](https://github.com/ess-intro/presentation-org-mode) by @greg-minshall.  Possible reviewers: @frederic-santos  
-- [Customizing and Extending](https://github.com/ess-intro/presentation-ess-customization/) by @frederic-santos. Possible reviewers: @plantarum 
-- [ESS with Remote Servers](https://github.com/ess-intro/presentation-remote-server) by @chr1swallace. Possible reviewers: TBD 
+- [ESS Installation](https://github.com/ess-intro/presentation-ess-base-install) by @plantarum.  Possible reviewer(s): TBD 
+- [ESS with Spacemacs](https://github.com/ess-intro/presentation-ess-from-spacemacs) by @aezarebski. Possible reviewer(s): TBD 
+- [First Steps with Emacs](https://github.com/ess-intro/presentation-first-steps) by @eddelbuettel. Possible reviewer(s): TBD
+- [ESS and RMarkdown](https://github.com/ess-intro/presentation-rmarkdown) by @plantarum.  Possible reviewer(s): TBD 
+- [ESS and Org-Mode](https://github.com/ess-intro/presentation-org-mode) by @greg-minshall.  Reviewer(s): @frederic-santos  
+- [Customizing and Extending](https://github.com/ess-intro/presentation-ess-customization/) by @frederic-santos. Reviewer(s): @plantarum 
+- [ESS with Remote Servers](https://github.com/ess-intro/presentation-remote-server) by @chr1swallace. Possible reviewer(s): TBD 
 
 ### Needed
 
 This is a subset of possible topics from below. Please 'adopt' a topic and add it.  It can be moved up as progress is made.
 
-- [Basic Emacs Editing]() maybe @eddelbuettel (who thinks we need this but is a little worried about doing it being 'too large')
+- ....
 
 ### Old Content Below
 
