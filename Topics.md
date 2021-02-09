@@ -21,6 +21,7 @@ This is a subset of possible topics from below. Please 'adopt' a topic and add i
 - how about Emacs in terminal mode in tmux / byobu and with that showing a shared session ? There is currently so
   much social media hoopla over 'paired programming in vs code' which ... a smart GSoC student showed probably 15 years or
   so ago via tmux.
+- ... add more items here as ideas pop up ...
 
 
 
