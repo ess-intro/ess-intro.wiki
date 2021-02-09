@@ -16,7 +16,13 @@ The following list tries to order the presentations from 'general' ("intro") to 
 
 This is a subset of possible topics from below. Please 'adopt' a topic and add it.  It can be moved up as progress is made.
 
-- ....
+- any interest in Emacs daemon + client mode ? I (@eddelbuettel) use it a ton and could demo that.  
+  Stateful sessions are really nice for multiple (quasi-persistent) ESS sessions too
+- how about Emacs in terminal mode in tmux / byobu and with that showing a shared session ? There is currently so
+  much social media hoopla over 'paired programming in vs code' which ... a smart GSoC student showed probably 15 years or
+  so ago via tmux.
+
+
 
 ### Old Content Below
 
