@@ -2,6 +2,10 @@
 
 This page contains information about how to contribute new presentations to this organization.
 
+## Making recordings
+
+[OBS Studio](https://obsproject.com/) can be used to record presentations
+ 
 ## Uploading recordings
 
 Put it online /somewhere/. The ideal move is you doing that at YouTube. The process is to
