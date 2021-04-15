@@ -15,3 +15,7 @@ Upload the file to YouTube!  Your GMail handle should allow you to log into YouT
 3. you upload it after switching to you ess-intro group
 
 If you are having trouble uploading the video via Firefox, try using Chrome for the upload.
+
+## After you have uploaded
+
+Edit the list of presentations [here](https://github.com/ess-intro/ess-intro.github.io/blob/main/index.Rmd) to include your presentation and links to the materials.
