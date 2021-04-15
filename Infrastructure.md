@@ -4,8 +4,7 @@ This page contains information about how to contribute new presentations to this
 
 ## Making recordings
 
-[OBS Studio](https://obsproject.com/) can be used to record presentations.  Each author is expected to
-produce a file in [mp4 format]() suitable for YouTube upload.
+[OBS Studio](https://obsproject.com/) can be used to record presentations in [mp4 format](https://en.wikipedia.org/wiki/MPEG-4_Part_14) suitable for YouTube upload.
  
 ## Uploading recordings
 
