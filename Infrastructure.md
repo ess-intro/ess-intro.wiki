@@ -4,14 +4,15 @@ This page contains information about how to contribute new presentations to this
 
 ## Making recordings
 
-[OBS Studio](https://obsproject.com/) can be used to record presentations
+[OBS Studio](https://obsproject.com/) can be used to record presentations.  Each author is expected to
+produce a file in [mp4 format]() suitable for YouTube upload.
  
 ## Uploading recordings
 
-Put it online /somewhere/. The ideal move is you doing that at YouTube. The process is to
+Upload the file to YouTube!  Your GMail handle should allow you to log into YouTube. The process is to
 
-1. tell admin your account name at youtube (if you use a google account then this is just your gmail)
-2. admin adds you to that ess-intro group and you accept the invitation to be part of this group
+1. tell one of the existing admins your account name at youtube (if you use a google account then this is just your gmail)
+2. admin adds you to that ess-intro group and you accept the invitation to be part of this group allowing you to upload
 3. you upload it after switching to you ess-intro group
 
 If you are having trouble uploading the video via Firefox, try using Chrome for the upload.
