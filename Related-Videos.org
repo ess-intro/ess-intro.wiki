@@ -7,4 +7,4 @@ tutorials.
 
 Toby Hocking series [[https://youtube.com/playlist?list=PLwc48KSH3D1Onsed66FPLywMSIQmAhUYJ][Emacs and R]]
 
-Mike Zamansky [[https://www.youtube.com/channel/UCxkMDXQ5qzYOgXPRnOBrp1w][Using Emacs]] videos series with over 70 (!!) videos
+Mike Zamansky [[https://www.youtube.com/channel/UCxkMDXQ5qzYOgXPRnOBrp1w][Using Emacs]] series with over 70 (!!) videos
