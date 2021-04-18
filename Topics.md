@@ -1,15 +1,18 @@
 ## Topics
 
+### In "Production" and live (see [front page](https://ess-intro.github.io))
+
+- [First Steps with Emacs](https://github.com/ess-intro/presentation-first-steps) by @eddelbuettel. ~Possible reviewer(s): TBD~
+- [ESS Installation](https://github.com/ess-intro/presentation-ess-base-install) by @plantarum.  ~Possible reviewer(s): TBD~ 
+- [ESS with Spacemacs](https://github.com/ess-intro/presentation-ess-from-spacemacs) by @aezarebski. ~Possible reviewer(s): TBD~ 
+- [Customizing and Extending](https://github.com/ess-intro/presentation-ess-customization/) by @frederic-santos. Reviewer(s): @plantarum 
+- [ESS and Org-Mode](https://github.com/ess-intro/presentation-org-mode) by @greg-minshall.  Reviewer(s): @frederic-santos  
+
 ### In Preparation
 
 The following list tries to order the presentations from 'general' ("intro") to more 'specific' (and the order is by no means final).
 
-- [ESS Installation](https://github.com/ess-intro/presentation-ess-base-install) by @plantarum.  Possible reviewer(s): TBD 
-- [ESS with Spacemacs](https://github.com/ess-intro/presentation-ess-from-spacemacs) by @aezarebski. Possible reviewer(s): TBD 
-- [First Steps with Emacs](https://github.com/ess-intro/presentation-first-steps) by @eddelbuettel. Possible reviewer(s): TBD
 - [ESS and RMarkdown](https://github.com/ess-intro/presentation-rmarkdown) by @plantarum.  Possible reviewer(s): TBD 
-- [ESS and Org-Mode](https://github.com/ess-intro/presentation-org-mode) by @greg-minshall.  Reviewer(s): @frederic-santos  
-- [Customizing and Extending](https://github.com/ess-intro/presentation-ess-customization/) by @frederic-santos. Reviewer(s): @plantarum 
 - [ESS with Remote Servers](https://github.com/ess-intro/presentation-remote-server) by @chr1swallace. Possible reviewer(s): TBD 
 
 ### Needed
@@ -21,6 +24,7 @@ This is a subset of possible topics from below. Please 'adopt' a topic and add i
 - how about Emacs in terminal mode in tmux / byobu and with that showing a shared session ? There is currently so
   much social media hoopla over 'paired programming in vs code' which ... a smart GSoC student showed probably 15 years or
   so ago via tmux.
+- simple video about `C-x c` and compile mode invoking `make -k` by default which is suitable for just about any command (_i.e._ (R)Markdown render, script run, package build, ...)
 - ... add more items here as ideas pop up ...
 
 
