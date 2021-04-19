@@ -6,6 +6,7 @@ We are aiming to produce a set of introductory documents showing the magic of [E
 - [Topics](Topics) we may want to cover as well as who may cover them
 - [Style](Style) to see how we can achieve a somewhat coherent look and feel
 - [Infrastructure](Infrastructure) for creating and sharing the documents
+- [Feedback](Feedback) regarding the current presentations
 
 ### General Support for using Emacs, ESS, and R
 
